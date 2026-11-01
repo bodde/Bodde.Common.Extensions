@@ -9,6 +9,8 @@ ArrayExamples();
 TypeExamples();
 RegexExamples();
 FormatExamples();
+Base64Examples();
+
 
 static void StringExamples()
 {
@@ -273,26 +275,6 @@ static void RegexExamples()
         );
 }
 
-static void FormatExamples()
-{
-    Console.WriteLine();
-    Console.WriteLine("Format Examples");
-    Console.WriteLine("------------------------------------------------------------------------------");
-
-    var engineering = new Department(1, "Engineering");
-
-    var john = new Employee(1, "John", "Smith", 35, engineering);
-    var mario = new Employee(2, "Mario", "Rossi", 23, engineering, john);
-
-    Employee[] employees = [john, mario];
-
-    Console.WriteLine("\n<employees>.FormatAsTable()");
-    Console.WriteLine(employees.FormatAsTable());
-
-    Console.WriteLine("\n<employees>.FormatAsTable([new (_ => _.Name),new (_ => _.Surname), new (_ => _.Department.Name, \"Department\")])");
-    Console.WriteLine(employees.FormatAsTable([new(_ => _.Name), new(_ => _.Surname), new(_ => _.Department.Name, "Department")]));
-}
-
 
 static void RegexGetMatchValuesExample(
     string regexName,
@@ -384,6 +366,42 @@ static void MatchCollectionGetNamedGroupsValuesExample(
     }
 }
 
+
+
+static void FormatExamples()
+{
+    Console.WriteLine();
+    Console.WriteLine("Format Examples");
+    Console.WriteLine("------------------------------------------------------------------------------");
+
+    var engineering = new Department(1, "Engineering");
+
+    var john = new Employee(1, "John", "Smith", 35, engineering);
+    var mario = new Employee(2, "Mario", "Rossi", 23, engineering, john);
+
+    Employee[] employees = [john, mario];
+
+    Console.WriteLine("\n<employees>.FormatAsTable()");
+    Console.WriteLine(employees.FormatAsTable());
+
+    Console.WriteLine("\n<employees>.FormatAsTable([new (_ => _.Name),new (_ => _.Surname), new (_ => _.Department.Name, \"Department\")])");
+    Console.WriteLine(employees.FormatAsTable([new(_ => _.Name), new(_ => _.Surname), new(_ => _.Department.Name, "Department")]));
+}
+
+static void Base64Examples()
+{
+    Console.WriteLine();
+    Console.WriteLine("Base64 Examples");
+    Console.WriteLine("------------------------------------------------------------------------------");
+
+    var value = "Hello World! 123 @#$%^&*()_+";
+    var base64Value = value.ToBase64();
+    Console.WriteLine($"{value.Display()}.ToBase64() // {base64Value.Display()}"); // "SGVsbG8gV29ybGQhIDEyMyBAIyQlXiYqKClfKw=="
+
+    var decodedValue = base64Value.FromBase64();
+    Console.WriteLine($"{base64Value.Display()}.FromBase64() // {decodedValue.Display()}"); // "Hello World! 123 @#$%^&*()_+"
+}
+
 internal static class DisplayExtensions
 {
     internal static string Display(this string[] values)
@@ -408,6 +426,7 @@ internal static class DisplayExtensions
         return value?.ToString() ?? "<null>";
     }
 }
+
 
 internal record Department(int Id, string Name)
 {
