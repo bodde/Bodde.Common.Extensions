@@ -43,6 +43,8 @@ using Bodde.Common.Extensions;
 | `string` | [`FromCsv`](#stringfromcsv) | Splits a CSV-formatted string into an array of strings. |
 | `string` | [`FromCsv<T>`](#stringfromcsv-1) | Converts a CSV-formatted string into an array of values implementing `IConvertible`. |
 | `string` | [`FromCsv<T> with parser`](#stringfromcsv-with-parser) | Converts each CSV value with a custom parser function. |
+| `string` | [`ToBase64`](#stringtobase64) | Encodes a string as Base64 using UTF-8. |
+| `string` | [`FromBase64`](#stringfrombase64) | Decodes a Base64-encoded string into UTF-8 text. |
 | `IEnumerable<T>` | [`FormatAsTable<T>`](#ienumerabletformatastablet) | Formats a sequence as a text table. |
 | `string?` | [`IsNullOrEmpty`](#stringisnullorempty) | Determines whether a string is `null` or empty. |
 | `string?` | [`IsNullOrWhiteSpace`](#stringisnullorwhitespace) | Determines whether a string is `null`, empty, or contains only whitespace characters. |
@@ -259,6 +261,26 @@ John       35
 Maria      29
 
 */
+```
+
+### string.ToBase64
+
+Encodes a string as Base64 using UTF-8.
+
+**Return type:** `string` - The Base64-encoded string.
+
+```csharp
+var encoded = "Hello World!".ToBase64(); // SGVsbG8gV29ybGQh
+```
+
+### string.FromBase64
+
+Decodes a Base64-encoded string into UTF-8 text.
+
+**Return type:** `string` - The decoded text.
+
+```csharp
+var decoded = "SGVsbG8gV29ybGQh".FromBase64(); // Hello World!
 ```
 
 ### string?.IsNullOrEmpty
