@@ -10,7 +10,7 @@ It does not depend on any other package.
 
 ## License
 
-Starting from version **2.0.0** this project is licensed under the **[Hippocratic License 3.0](https://firstdonoharm.dev)**. Please see the [LICENSE](https://github.com/bodde/Bodde.Architecture/blob/main/LICENSE) file for full details on permitted uses and ethical restrictions.
+Starting from version **2.0.0** this project is licensed under the **[Hippocratic License 3.0](https://firstdonoharm.dev)**. Please see the [LICENSE](https://github.com/bodde/Bodde.Common.Extensions/blob/main/LICENSE) file for full details on permitted uses and ethical restrictions.
 
 ### Previous Versions (MIT License)
 All releases up to version **1.5.0** remain permanently available under the **MIT License**. If you are currently using an older version and cannot comply with the updated license terms, you may continue to use, fork, and distribute those specific versions under the original MIT terms.
