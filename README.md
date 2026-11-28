@@ -1,6 +1,6 @@
 # Bodde.Common.Extensions
 
-[![License](https://img.shields.io/badge/license-hippocratic%20license-orange.svg)](https://github.com/bodde/Bodde.Architecture/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-hippocratic%20license-orange.svg)](https://github.com/bodde/Bodde.Common.Extensions/blob/main/LICENSE)
 [![.NET Standard](https://img.shields.io/badge/.NET%20Standard-2.0-512BD4)](https://dotnet.microsoft.com/platform/dotnet-standard)
 [![Build](https://github.com/bodde/Bodde.Common.Extensions/actions/workflows/dotnet.yml/badge.svg)](https://github.com/bodde/Bodde.Common.Extensions/actions)
 [![Code coverage](https://img.shields.io/badge/code%20coverage-100%25-brightgreen)](https://github.com/bodde/Bodde.Common.Extensions/tree/main/Bodde.Common.Extensions.Test)
