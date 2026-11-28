@@ -1,12 +1,19 @@
 # Bodde.Common.Extensions
 
-[![License](https://img.shields.io/badge/license-hippocratic%20license-orange.svg?longCache=true&style=for-the-badge)]([https://github.com/bodde/Bodde.Architecture/blob/main/LICENSE](https://github.com/bodde/Bodde.Common.Extensions/blob/main/LICENSE))
+[![License](https://img.shields.io/badge/license-hippocratic%20license-orange.svg)](https://github.com/bodde/Bodde.Architecture/blob/main/LICENSE)
 [![.NET Standard](https://img.shields.io/badge/.NET%20Standard-2.0-512BD4)](https://dotnet.microsoft.com/platform/dotnet-standard)
 [![Build](https://github.com/bodde/Bodde.Common.Extensions/actions/workflows/dotnet.yml/badge.svg)](https://github.com/bodde/Bodde.Common.Extensions/actions)
 [![Code coverage](https://img.shields.io/badge/code%20coverage-100%25-brightgreen)](https://github.com/bodde/Bodde.Common.Extensions/tree/main/Bodde.Common.Extensions.Test)
 
 This package contains a collection of lightweight extension methods for the most common uses.
 It does not depend on any other package.
+
+## License
+
+Starting from version **2.0.0** this project is licensed under the **[Hippocratic License 3.0](https://firstdonoharm.dev)**. Please see the [LICENSE](https://github.com/bodde/Bodde.Architecture/blob/main/LICENSE) file for full details on permitted uses and ethical restrictions.
+
+### Previous Versions (MIT License)
+All releases up to version **2.0.0** remain permanently available under the **MIT License**. If you are currently using an older version and cannot comply with the updated license terms, you may continue to use, fork, and distribute those specific versions under the original MIT terms.
 
 
 ## Getting Started
